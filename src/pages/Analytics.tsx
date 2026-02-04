@@ -1,10 +1,10 @@
 import { useMemo } from 'react';
 import { PieChart, Pie, Cell, ResponsiveContainer, BarChart, Bar, XAxis, YAxis, Tooltip, CartesianGrid } from 'recharts';
 import { useExpenses } from '../hooks/useExpenses';
-import { CATEGORIES, getCategory } from '../data/categories';
-import { startOfMonth, format, subMonths, getYear, getMonth } from 'date-fns';
+import { getCategory } from '../data/categories';
+import { format, subMonths, getYear, getMonth, parseISO } from 'date-fns';
 
-const COLORS = CATEGORIES.map(c => c.color);
+// const COLORS = CATEGORIES.map(c => c.color);
 
 const Analytics = () => {
     const { expenses } = useExpenses();
@@ -32,7 +32,7 @@ const Analytics = () => {
         const data = [];
         for (let i = 5; i >= 0; i--) {
             const date = subMonths(new Date(), i);
-            const monthStart = startOfMonth(date);
+            // const monthStart = startOfMonth(date);
             const monthLabel = format(date, 'MMM');
 
             const monthlyTotal = expenses
@@ -142,6 +142,6 @@ const Analytics = () => {
 };
 
 // Need to import parseISO
-import { parseISO } from 'date-fns';
+// import { parseISO } from 'date-fns';
 
 export default Analytics;

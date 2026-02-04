@@ -1,4 +1,4 @@
-import { Trash2, Download, AlertTriangle } from 'lucide-react';
+import { Download, AlertTriangle } from 'lucide-react';
 import { useExpenses } from '../hooks/useExpenses';
 
 const Settings = () => {

@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import useLocalStorage from './useLocalStorage';
-import { Expense } from '../types';
+import type { Expense } from '../types';
 import { startOfMonth, endOfMonth, isWithinInterval, parseISO } from 'date-fns';
 
 export const useExpenses = () => {

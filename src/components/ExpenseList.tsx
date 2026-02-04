@@ -1,7 +1,7 @@
 import { format, parseISO } from 'date-fns';
 import { Trash2 } from 'lucide-react';
 import clsx from 'clsx';
-import { Expense } from '../types';
+import type { Expense } from '../types';
 import { getCategory } from '../data/categories';
 
 interface ExpenseListProps {

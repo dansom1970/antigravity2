@@ -3,7 +3,7 @@ import { format } from 'date-fns';
 import { Plus, Minus, Calendar, AlertCircle } from 'lucide-react';
 import clsx from 'clsx';
 import CategorySelector from './CategorySelector';
-import { TransactionType } from '../types';
+import type { TransactionType } from '../types';
 
 interface ExpenseFormProps {
     onSubmit: (data: {

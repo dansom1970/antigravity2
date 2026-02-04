@@ -1,6 +1,6 @@
 import clsx from 'clsx';
-import { CATEGORIES, getCategory } from '../data/categories';
-import { TransactionType } from '../types';
+import { CATEGORIES } from '../data/categories';
+import type { TransactionType } from '../types';
 
 interface CategorySelectorProps {
     selectedId: string;

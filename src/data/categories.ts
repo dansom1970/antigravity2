@@ -1,4 +1,4 @@
-import { Category } from '../types';
+import type { Category } from '../types';
 
 export const CATEGORIES: Category[] = [
     { id: 'food', name: 'Food & Dining', icon: '🍕', color: '#F59E0B', type: 'expense' },
